@@ -25,8 +25,8 @@
 * **Subdomain Takeovers:** Automating CNAME verification for staging environments.
 
 ### 📈 GitHub Stats
-![Vishnu's Stats](https://github-readme-stats.vercel.app/api?username=eye_patch0&show_icons=true&theme=tokyonight&count_private=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=eye_patch0&layout=compact&theme=tokyonight)
+![Vishnu's Stats](https://github-readme-stats.vercel.app/api?username=vishnu-k&show_icons=true&theme=tokyonight&count_private=true)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=vishnu-k&layout=compact&theme=tokyonight)
 
 ---
 [LinkedIn](https://inkedin.com/in/vishnu-keloth07) | [Write-ups (Coming Soon)] | [PGP Public Key]()
